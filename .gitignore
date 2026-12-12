@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+artifacts/
+
+# Planning notes and specs stay private, never in the public repo
+.claude/
+specs/
+*.spec.md
